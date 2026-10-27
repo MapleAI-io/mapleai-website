@@ -14,3 +14,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 .indexnow-key
+
+# Blog bot dependencies
+node_modules/

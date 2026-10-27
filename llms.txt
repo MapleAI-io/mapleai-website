@@ -14,8 +14,16 @@ Maple AI is one of the few Canadian consultancies focused on implementing Claude
 
 - [Claude Code for Small Business](https://mapleai.io/claude-code/): What Claude Code is, how a non-technical business actually uses it, and what implementation involves
 - [Claude Code for Non-Developers](https://mapleai.io/claude-code/for-non-developers): Plain-English guide covering what it is, what you can build, and how to start without the terminal
-- [Claude Code vs Codex CLI](https://mapleai.io/claude-code/vs-codex): Honest 2026 comparison on quality, speed and pricing, with a recommendation for SMBs
+- [Claude Code vs OpenAI Codex](https://mapleai.io/claude-code/vs-codex): Honest October 2026 comparison on desktop apps, computer use and pricing, with a recommendation for SMBs
 - [Claude Code Training and Workshops](https://mapleai.io/claude-code/training): Half-day and full-day hands-on training built around a team's real work
+
+## Codex
+
+Maple AI also sets up OpenAI Codex and ChatGPT Work for small businesses whose teams already use ChatGPT, and tells clients honestly which tool fits.
+
+- [OpenAI Codex for Small Business](https://mapleai.io/codex/): What Codex is in 2026, plan pricing, Sol vs Terra, use cases and how setup works
+- [Getting Started with Codex](https://mapleai.io/codex/getting-started): Step-by-step for business owners: plan, install, model, first task, guardrails
+- [Codex Computer Use](https://mapleai.io/codex/computer-use): How ChatGPT operates apps on Mac and Windows, prompt injection risk, safe first tasks
 
 ## Services
 
@@ -25,6 +33,16 @@ Maple AI is one of the few Canadian consultancies focused on implementing Claude
 - [Custom AI Chatbots](https://mapleai.io/services/ai-chatbots): Claude-powered chatbots trained on your business that qualify leads and write into your CRM
 - [AI Training and Workshops](https://mapleai.io/services/ai-training-workshops): Team training on Claude, ChatGPT and practical automation
 
+## Blog
+
+Weekly plain-English posts on new AI tools for small business. Every claim links to its source.
+
+- [Blog index](https://mapleai.io/blog/): All posts, newest first
+- [AI that uses your computer: where computer use stands in October 2026](https://mapleai.io/blog/ai-computer-use-explained): ChatGPT and Claude can now click, type and move through apps on Mac and Windows. What works, what the real risks are, and where a small business should start.
+- [OpenAI Codex in October 2026: every update a business owner should know](https://mapleai.io/blog/codex-october-2026-updates): Codex is no longer just for programmers. New default model, GPT-6.1 Terra, CLI updates and plan pricing, explained for small business owners.
+- [GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business](https://mapleai.io/blog/gpt-6-1-terra-small-business): OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.
+
+<!-- blog:end -->
 ## Company
 
 - [Home](https://mapleai.io/): Overview, client work and contact

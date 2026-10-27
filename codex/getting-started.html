@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting started with OpenAI Codex: a guide for business owners | Maple AI</title>
+  <meta name="description" content="How a small business gets up and running with OpenAI Codex: picking a plan, installing the app, choosing a model, a first task and the guardrails to set.">
+  <link rel="canonical" href="https://mapleai.io/codex/getting-started">
+  <link rel="alternate" type="application/rss+xml" title="Maple AI Blog" href="https://mapleai.io/blog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mapleai.io/codex/getting-started">
+  <meta property="og:title" content="Getting started with OpenAI Codex: a guide for business owners">
+  <meta property="og:description" content="How a small business gets up and running with OpenAI Codex: picking a plan, installing the app, choosing a model, a first task and the guardrails to set.">
+  <meta property="og:site_name" content="Maple AI">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://mapleai.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Maple AI - done-for-you AI systems for Canadian small business">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Getting started with OpenAI Codex: a guide for business owners">
+  <meta name="twitter:description" content="How a small business gets up and running with OpenAI Codex: picking a plan, installing the app, choosing a model, a first task and the guardrails to set.">
+  <meta property="twitter:image" content="https://mapleai.io/images/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Getting started with OpenAI Codex: a guide for business owners",
+  "description": "How a small business gets up and running with OpenAI Codex: picking a plan, installing the app, choosing a model, a first task and the guardrails to set.",
+  "dateModified": "2026-10-27",
+  "author": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "mainEntityOfPage": "https://mapleai.io/codex/getting-started",
+  "image": "https://mapleai.io/images/og-image.png",
+  "citation": [
+    "https://learn.chatgpt.com/docs/pricing",
+    "https://learn.chatgpt.com/docs",
+    "https://learn.chatgpt.com/docs/changelog"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mapleai.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Codex",
+      "item": "https://mapleai.io/codex/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Getting Started",
+      "item": "https://mapleai.io/codex/getting-started"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to know how to code to use Codex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The ChatGPT desktop app lets you describe the job in plain English. The command line and code editor versions are optional and aimed at developers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Codex on the free ChatGPT plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, OpenAI includes Codex in every plan from Free up. Usage limits are lower on cheaper plans, and GPT-6.1 Terra is only on paid plans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does setup take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Installing and signing in takes minutes. Getting a team using it well, with guardrails and saved workflows, usually takes one to four weeks."
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .post-hero { padding: 160px 0 60px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
+    .post-hero h1 { font-size: clamp(2rem, 4vw, 3rem); max-width: 800px; line-height: 1.18; }
+    .post-hero .lede { font-size: 1.12rem; max-width: 700px; margin-top: 18px; color: var(--text-2); line-height: 1.7; }
+    .post-meta { margin-top: 18px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.88rem; color: var(--text-3); }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-3); margin-bottom: 22px; }
+    .breadcrumb a { color: var(--text-3); transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .breadcrumb span { color: var(--text-2); }
+    .verdict { background: var(--accent-low); border: 1px solid var(--accent); border-radius: var(--radius-lg); padding: 30px 32px; margin-top: 28px; max-width: 760px; }
+    .verdict .v-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .verdict h3 { font-family: var(--font-d); font-size: 1.4rem; margin-bottom: 10px; }
+    .verdict p { font-size: 1rem; line-height: 1.7; color: var(--text); margin-bottom: 0; }
+    .post-body { padding: 70px 0 90px; }
+    .post-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: start; }
+    .post-content { max-width: 720px; }
+    .post-content h2 { font-size: clamp(1.55rem, 2.6vw, 2rem); margin: 48px 0 14px; }
+    .post-content h2:first-child { margin-top: 0; }
+    .post-content p { font-size: 1.04rem; line-height: 1.8; margin-bottom: 18px; color: var(--text); }
+    .post-content ul { margin: 0 0 22px 22px; }
+    .post-content ul li { font-size: 1.02rem; line-height: 1.8; margin-bottom: 8px; list-style: disc; color: var(--text); }
+    .post-content a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .callout { background: var(--accent-low); border-left: 3px solid var(--accent); padding: 22px 26px; border-radius: 0 var(--radius) var(--radius) 0; margin: 28px 0; }
+    .callout p { margin-bottom: 0; font-size: 0.98rem; }
+    .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .sources h2 { font-size: 1.1rem; margin: 0 0 12px; }
+    .sources ol { margin-left: 20px; }
+    .sources li { font-size: 0.9rem; line-height: 1.7; color: var(--text-2); margin-bottom: 6px; list-style: decimal; }
+    .side-cta { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; position: sticky; top: 100px; }
+    .side-cta h3 { font-family: var(--font-d); font-size: 1.2rem; margin-bottom: 10px; }
+    .side-cta p { font-size: 0.94rem; color: var(--text-2); margin-bottom: 18px; line-height: 1.65; }
+    .side-cta hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+    .side-cta .tick { display: flex; gap: 8px; align-items: flex-start; font-size: 0.88rem; color: var(--text-2); margin-bottom: 8px; }
+    .side-cta .tick span:first-child { color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    .rel-strip { background: var(--bg-2); border-top: 1px solid var(--border); padding: 70px 0; }
+    .rel-strip h3 { font-family: var(--font-d); font-size: 1.6rem; margin-bottom: 22px; }
+    .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .rel-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; transition: all 0.2s var(--ease); }
+    .rel-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .rel-card .when { font-size: 0.78rem; color: var(--text-3); margin-bottom: 8px; }
+    .rel-card h4 { font-family: var(--font-d); font-size: 1.05rem; margin-bottom: 8px; }
+    .rel-card p { font-size: 0.9rem; color: var(--text-2); margin-bottom: 12px; line-height: 1.6; }
+    .rel-card .arrow { color: var(--accent); font-weight: 600; font-size: 0.85rem; }
+    @media (max-width: 900px) {
+      .post-layout { grid-template-columns: 1fr; gap: 40px; }
+      .side-cta { position: static; }
+      .rel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCV3WZ232D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JCV3WZ232D');
+  </script>
+</head>
+<body>
+<nav id="nav"><div class="container"><div class="nav-inner">
+  <a href="/" class="nav-logo">
+    <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 2C12 2 10.5 5 8 6C8 6 10 6.5 10 8C10 8 7 7 5 9C5 9 7.5 9.5 7 11C7 11 4 10 3 13C3 13 6 12.5 6 14.5C6 14.5 4 15 4.5 17C4.5 17 7 15.5 8 16.5L10.5 22H11V18H13V22H13.5L16 16.5C17 15.5 19.5 17 19.5 17C20 15 18 14.5 18 14.5C18 12.5 21 13 21 13C20 10 17 11 17 11C16.5 9.5 19 9 19 9C17 7 14 8 14 8C14 6.5 16 6 16 6C13.5 5 12 2 12 2Z" fill="#1d6b3a"/></svg>
+    Maple <span class="logo-ai">AI</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/services">Services</a></li>
+    <li><a href="/claude-code/">Claude Code</a></li>
+    <li><a href="/codex/">Codex</a></li>
+    <li><a href="/how-it-works">How It Works</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="btn btn-primary btn-sm nav-cta">Book Free Audit</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</div></div></nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/services">Services</a>
+  <a href="/claude-code/">Claude Code</a>
+  <a href="/codex/">Codex</a>
+  <a href="/how-it-works">How It Works</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about">About</a>
+  <a href="/#contact">Contact</a>
+  <a href="/#contact" class="btn btn-primary">Book Free Audit</a>
+</div>
+
+<section class="post-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> / <a href="/codex/">Codex</a> / <span>Getting Started</span>
+    </div>
+    <span class="section-label">Codex Guide</span>
+    <h1>Getting started with OpenAI Codex: a guide for business owners</h1>
+    <p class="lede">You do not need to be a developer to use Codex. This is the order we follow when we set it up for a small business, written so you can do it yourself.</p>
+    <div class="post-meta"><span>Updated October 27, 2026</span><span>By Maple AI</span></div>
+    <div class="verdict">
+      <div class="v-label">The short version</div>
+      <h3>Pick a plan, install the desktop app, start on one boring task</h3>
+      <p>Most small teams start on ChatGPT Business. Use the desktop app, not the command line. Give Codex one low-risk, repetitive job and set clear limits before you widen its access.</p>
+    </div>
+  </div>
+</section>
+
+<section class="post-body">
+  <div class="container">
+    <div class="post-layout">
+      <article class="post-content">
+        <h2>Step 1: Pick the right plan</h2>
+        <p>Codex comes with every ChatGPT plan, per <a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener">OpenAI's pricing page</a>. A solo owner can start on Plus (US$20 a month). A team of two or more should look at Business (US$20 per user a month billed yearly, or US$25 monthly), which adds admin controls and a shared workspace. Pro (US$100 to US$500 a month) only makes sense for someone using it hard every day.</p>
+        <p>Our advice: start everyone on the cheaper tier. Upgrade the one or two people who hit usage limits, not the whole team.</p>
+        <h2>Step 2: Use the desktop app</h2>
+        <p>OpenAI offers Codex in a lot of places: a desktop app, a command line tool, code editor extensions, the web, the cloud and mobile, according to <a href="https://learn.chatgpt.com/docs" target="_blank" rel="noopener">OpenAI's docs</a>. For a non-technical team, the <strong>ChatGPT desktop app</strong> is the one to use. It puts Chat, Work and Codex side by side, and it is the only place computer use runs.</p>
+        <p>Install it on the machines of the people who will use it, sign in with your company ChatGPT account, and open the Codex tab.</p>
+        <h2>Step 3: Choose a model</h2>
+        <p>Your plan will show one or more models. <strong>GPT-6.1 Sol</strong> is the default and the stronger of the two. <strong>GPT-6.1 Terra</strong>, added on October 26, 2026 per the <a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">Codex changelog</a>, is faster and lighter. Start routine jobs on Terra and move to Sol when the result needs more care.</p>
+        <h2>Step 4: Give it one boring task</h2>
+        <p>The best first job is repetitive, easy to check, and harmless if it goes wrong. Some good ones:</p>
+        <ul>
+          <li>Turn a folder of PDF invoices into one spreadsheet with date, vendor and amount.</li>
+          <li>Rename and sort a messy folder of job photos by address and date.</li>
+          <li>Summarize last month's meeting notes into one page of decisions and to-dos.</li>
+          <li>Build a simple checklist page for a process your team repeats every week.</li>
+        </ul>
+        <p>Write the request the way you would brief a new hire: what the input is, what you want back, and what it should not touch. Then check the result line by line the first few times.</p>
+        <h2>Step 5: Set guardrails before you widen access</h2>
+        <ul>
+          <li><strong>Separate logins.</strong> Give the AI its own limited account in any system it works in, not an admin login.</li>
+          <li><strong>No money, no customers, no passwords.</strong> Keep banking, payroll and customer email off limits until your team trusts it.</li>
+          <li><strong>Approve each app.</strong> Computer use asks permission per app. Leave &quot;Always allow&quot; off at first. More in our <a href="/codex/computer-use">computer use guide</a>.</li>
+          <li><strong>Write it down.</strong> Save the prompts that work as reusable presets so everyone runs a job the same way.</li>
+        </ul>
+        <div class="callout"><p><strong>Rule of thumb:</strong> treat Codex like a capable new hire on day one. Clear instructions, limited keys, and you check the work until it earns more trust.</p></div>
+        <h2>Step 6: Decide if Codex is the right tool</h2>
+        <p>Codex is a strong pick if your team already lives in ChatGPT. For long, careful business tasks, many of the small businesses we work with do better on <a href="/claude-code/">Claude Code</a>. Read our <a href="/claude-code/vs-codex">Claude Code vs Codex comparison</a>, or <a href="/#contact">ask us</a> and we will tell you straight.</p>
+        <h2>Common questions</h2>
+        <div class="faq-list" style="margin-top:18px;">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Do I need to know how to code to use Codex?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">No. The ChatGPT desktop app lets you describe the job in plain English. The command line and code editor versions are optional and aimed at developers.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is Codex on the free ChatGPT plan?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Yes, OpenAI includes Codex in every plan from Free up. Usage limits are lower on cheaper plans, and GPT-6.1 Terra is only on paid plans.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does setup take?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Installing and signing in takes minutes. Getting a team using it well, with guardrails and saved workflows, usually takes one to four weeks.</div></div></div>
+        </div>
+        <div class="sources">
+          <h2>Sources</h2>
+          <ol>
+            <li><a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener">OpenAI: ChatGPT Work and Codex pricing</a></li>
+            <li><a href="https://learn.chatgpt.com/docs" target="_blank" rel="noopener">OpenAI: Codex and ChatGPT Work docs</a></li>
+            <li><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">OpenAI Codex changelog</a></li>
+          </ol>
+        </div>
+      </article>
+
+      <aside class="side-cta">
+        <h3>Want Codex set up for your team?</h3>
+        <p>30-minute call. We look at how your team works and tell you what Codex should take off your plate first. No pitch.</p>
+        <a href="/#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book Free Audit</a>
+        <hr>
+        <div class="tick"><span>&#x2713;</span><span>Plan sizing and guardrails</span></div>
+        <div class="tick"><span>&#x2713;</span><span>Codex and Claude Code setups</span></div>
+        <div class="tick"><span>&#x2713;</span><span>SMB-focused, Ontario-based</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rel-strip">
+  <div class="container">
+    <span class="section-label">Keep Reading</span>
+    <h3>More on Codex</h3>
+    <div class="rel-grid">
+      <a href="/codex/" class="rel-card">
+        <div class="when">Hub</div>
+        <h4>OpenAI Codex for Small Business</h4>
+        <p>What Codex is, what it costs, which model to use and how we set it up.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/codex/computer-use" class="rel-card">
+        <div class="when">Guide</div>
+        <h4>Codex Computer Use</h4>
+        <p>How ChatGPT operates apps on your computer and how to start safely.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/claude-code/vs-codex" class="rel-card">
+        <div class="when">Comparison</div>
+        <h4>Claude Code vs Codex</h4>
+        <p>An honest comparison for small businesses.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:1px solid var(--border);padding-top:32px;">
+      <p>&copy; 2026 Maple AI. All rights reserved. Orangeville, Ontario.</p>
+      <div class="footer-legal"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a><a href="/privacy">Privacy</a><a href="/sitemap.xml">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/js/main.js"></script>
+</body>
+</html>

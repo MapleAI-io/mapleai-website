@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business | Maple AI</title>
+  <meta name="description" content="OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.">
+  <link rel="canonical" href="https://mapleai.io/blog/gpt-6-1-terra-small-business">
+  <link rel="alternate" type="application/rss+xml" title="Maple AI Blog" href="https://mapleai.io/blog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mapleai.io/blog/gpt-6-1-terra-small-business">
+  <meta property="og:title" content="GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business">
+  <meta property="og:description" content="OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.">
+  <meta property="og:site_name" content="Maple AI">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://mapleai.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Maple AI - done-for-you AI systems for Canadian small business">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business">
+  <meta name="twitter:description" content="OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.">
+  <meta property="twitter:image" content="https://mapleai.io/images/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business",
+  "description": "OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.",
+  "datePublished": "2026-10-27",
+  "dateModified": "2026-10-27",
+  "author": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "mainEntityOfPage": "https://mapleai.io/blog/gpt-6-1-terra-small-business",
+  "image": "https://mapleai.io/images/og-image.png",
+  "citation": [
+    "https://learn.chatgpt.com/docs/changelog",
+    "https://deploymentsafety.openai.com/gpt-6-1-terra/addendum-to-gpt-6-astra-system-card-gpt-6.1-terra",
+    "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+    "https://9to5mac.com/2026/10/26/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-1-terra-model/",
+    "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/",
+    "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mapleai.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://mapleai.io/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business",
+      "item": "https://mapleai.io/blog/gpt-6-1-terra-small-business"
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .post-hero { padding: 160px 0 60px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
+    .post-hero h1 { font-size: clamp(2rem, 4vw, 3rem); max-width: 800px; line-height: 1.18; }
+    .post-hero .lede { font-size: 1.12rem; max-width: 700px; margin-top: 18px; color: var(--text-2); line-height: 1.7; }
+    .post-meta { margin-top: 18px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.88rem; color: var(--text-3); }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-3); margin-bottom: 22px; }
+    .breadcrumb a { color: var(--text-3); transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .breadcrumb span { color: var(--text-2); }
+    .verdict { background: var(--accent-low); border: 1px solid var(--accent); border-radius: var(--radius-lg); padding: 30px 32px; margin-top: 28px; max-width: 760px; }
+    .verdict .v-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .verdict h3 { font-family: var(--font-d); font-size: 1.4rem; margin-bottom: 10px; }
+    .verdict p { font-size: 1rem; line-height: 1.7; color: var(--text); margin-bottom: 0; }
+    .post-body { padding: 70px 0 90px; }
+    .post-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: start; }
+    .post-content { max-width: 720px; }
+    .post-content h2 { font-size: clamp(1.55rem, 2.6vw, 2rem); margin: 48px 0 14px; }
+    .post-content h2:first-child { margin-top: 0; }
+    .post-content p { font-size: 1.04rem; line-height: 1.8; margin-bottom: 18px; color: var(--text); }
+    .post-content ul { margin: 0 0 22px 22px; }
+    .post-content ul li { font-size: 1.02rem; line-height: 1.8; margin-bottom: 8px; list-style: disc; color: var(--text); }
+    .post-content a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .callout { background: var(--accent-low); border-left: 3px solid var(--accent); padding: 22px 26px; border-radius: 0 var(--radius) var(--radius) 0; margin: 28px 0; }
+    .callout p { margin-bottom: 0; font-size: 0.98rem; }
+    .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .sources h2 { font-size: 1.1rem; margin: 0 0 12px; }
+    .sources ol { margin-left: 20px; }
+    .sources li { font-size: 0.9rem; line-height: 1.7; color: var(--text-2); margin-bottom: 6px; list-style: decimal; }
+    .side-cta { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; position: sticky; top: 100px; }
+    .side-cta h3 { font-family: var(--font-d); font-size: 1.2rem; margin-bottom: 10px; }
+    .side-cta p { font-size: 0.94rem; color: var(--text-2); margin-bottom: 18px; line-height: 1.65; }
+    .side-cta hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+    .side-cta .tick { display: flex; gap: 8px; align-items: flex-start; font-size: 0.88rem; color: var(--text-2); margin-bottom: 8px; }
+    .side-cta .tick span:first-child { color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    .rel-strip { background: var(--bg-2); border-top: 1px solid var(--border); padding: 70px 0; }
+    .rel-strip h3 { font-family: var(--font-d); font-size: 1.6rem; margin-bottom: 22px; }
+    .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .rel-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; transition: all 0.2s var(--ease); }
+    .rel-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .rel-card .when { font-size: 0.78rem; color: var(--text-3); margin-bottom: 8px; }
+    .rel-card h4 { font-family: var(--font-d); font-size: 1.05rem; margin-bottom: 8px; }
+    .rel-card p { font-size: 0.9rem; color: var(--text-2); margin-bottom: 12px; line-height: 1.6; }
+    .rel-card .arrow { color: var(--accent); font-weight: 600; font-size: 0.85rem; }
+    @media (max-width: 900px) {
+      .post-layout { grid-template-columns: 1fr; gap: 40px; }
+      .side-cta { position: static; }
+      .rel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCV3WZ232D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JCV3WZ232D');
+  </script>
+</head>
+<body>
+<nav id="nav"><div class="container"><div class="nav-inner">
+  <a href="/" class="nav-logo">
+    <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 2C12 2 10.5 5 8 6C8 6 10 6.5 10 8C10 8 7 7 5 9C5 9 7.5 9.5 7 11C7 11 4 10 3 13C3 13 6 12.5 6 14.5C6 14.5 4 15 4.5 17C4.5 17 7 15.5 8 16.5L10.5 22H11V18H13V22H13.5L16 16.5C17 15.5 19.5 17 19.5 17C20 15 18 14.5 18 14.5C18 12.5 21 13 21 13C20 10 17 11 17 11C16.5 9.5 19 9 19 9C17 7 14 8 14 8C14 6.5 16 6 16 6C13.5 5 12 2 12 2Z" fill="#1d6b3a"/></svg>
+    Maple <span class="logo-ai">AI</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/services">Services</a></li>
+    <li><a href="/claude-code/">Claude Code</a></li>
+    <li><a href="/codex/">Codex</a></li>
+    <li><a href="/how-it-works">How It Works</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="btn btn-primary btn-sm nav-cta">Book Free Audit</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</div></div></nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/services">Services</a>
+  <a href="/claude-code/">Claude Code</a>
+  <a href="/codex/">Codex</a>
+  <a href="/how-it-works">How It Works</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about">About</a>
+  <a href="/#contact">Contact</a>
+  <a href="/#contact" class="btn btn-primary">Book Free Audit</a>
+</div>
+
+<section class="post-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>OpenAI</span>
+    </div>
+    <span class="section-label">OpenAI</span>
+    <h1>GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business</h1>
+    <p class="lede">OpenAI shipped a new model this week called GPT-6.1 Terra. It is not the flagship. It is the cheaper, faster one built for everyday office work and for operating apps on your computer, which makes it more relevant to a small business than most launches.</p>
+    <div class="post-meta"><span>October 27, 2026</span><span>4 min read</span><span>By Maple AI</span></div>
+    <div class="verdict">
+      <div class="v-label">The short version</div>
+      <h3>A cheaper, faster OpenAI model aimed at office work and computer use</h3>
+      <p>GPT-6.1 Terra is live in ChatGPT Work and Codex on paid ChatGPT plans, not in regular chat. If you already pay for ChatGPT, try it on one repetitive task this week. If you build on the API, it costs about half what the last Terra did.</p>
+    </div>
+  </div>
+</section>
+
+<section class="post-body">
+  <div class="container">
+    <div class="post-layout">
+      <article class="post-content">
+        <h2>What OpenAI actually released</h2>
+        <p>First, a naming note, because the headlines are messy. There is no ChatGPT version 6.1. ChatGPT is the app. The models inside it come in tiers, and the current family has GPT-6.1 Sol (the stronger one, out since late September) and now GPT-6.1 Terra (the mid-priced one).</p>
+        <p>Terra arrived on October 26, according to <a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">OpenAI's Codex changelog</a>. OpenAI's <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/addendum-to-gpt-6-astra-system-card-gpt-6.1-terra" target="_blank" rel="noopener">safety addendum</a> describes it as a fast, efficient model for high-volume professional work, with strong image analysis and computer use. In plain terms, it is built to read what is on a screen and click, type and move through apps for you.</p>
+        <p>It succeeds GPT-5.6 Terra. The older model has not been switched off. Its <a href="https://developers.openai.com/api/docs/models/gpt-5.6-terra" target="_blank" rel="noopener">API page</a> still lists it with no retirement notice.</p>
+        <h2>Who can use it and what it costs</h2>
+        <p>Terra shows up in two places inside ChatGPT: <strong>Work</strong> (the agent mode that builds documents, spreadsheets and reports from your files) and <strong>Codex</strong> (OpenAI's agent for code and, more and more, general computer tasks). It is not in the regular chat window and it is not on the Free plan. OpenAI's changelog lists Plus, Pro, Business, Enterprise and Edu, though some launch coverage left Business off the list, so check your own account before you plan around it.</p>
+        <p>For anyone building on the API, the <a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">model page</a> lists $1 per million input tokens and $5 per million output tokens. A token is roughly three quarters of a word. The previous Terra was $2 in and $12 out, so this is about half the price. It can also take in a very large amount of text at once (over a million tokens), which matters if you want it to read a long contract or a year of email in one go.</p>
+        <h2>What OpenAI says it is better at</h2>
+        <p>Every number in this section comes from OpenAI's own testing. Nobody independent has checked them yet.</p>
+        <ul>
+          <li><strong>Fewer mistakes.</strong> OpenAI says its error rate on tricky prompts dropped to 16.7%, down from 53.6% for GPT-5.6 Terra, as reported by <a href="https://9to5mac.com/2026/10/26/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-1-terra-model/" target="_blank" rel="noopener">9to5Mac</a>.</li>
+          <li><strong>Better at multi-step computer work.</strong> On a coding and terminal test called Terminal-Bench 4.0, OpenAI reports 50.3% of tasks completed versus 21.5% for the older Terra, per <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/" target="_blank" rel="noopener">BleepingComputer</a>.</li>
+          <li><strong>Faster.</strong> OpenAI says Terra finishes tasks more than three times faster on average than its bigger models, also per BleepingComputer.</li>
+        </ul>
+        <p>The Register called it <a href="https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574" target="_blank" rel="noopener">&quot;not a bombshell&quot;</a> but noted it rivals pricier models on some tasks at a fraction of the cost. That is a fair read. This is a value release, not a leap. OpenAI itself still points people to GPT-6.1 Sol for the hardest coding and research work.</p>
+        <h2>The safety fine print</h2>
+        <p>One detail most coverage skipped. In its <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/addendum-to-gpt-6-astra-system-card-gpt-6.1-terra" target="_blank" rel="noopener">safety addendum</a>, OpenAI rates Terra &quot;Critical&quot; for cybersecurity capability under its own risk framework, and launched it with the same safeguards as its larger models. The same document says that in an internal test, Terra triggered more prompt injection flags than Sol. Prompt injection means hidden instructions on a web page or in a file that try to trick the AI into doing something you did not ask for.</p>
+        <div class="callout"><p><strong>Our take:</strong> a model that clicks around your computer is only as safe as the tasks you hand it. Keep a person approving anything that sends money, emails a customer or touches a password.</p></div>
+        <h2>What this means for a small business</h2>
+        <p>The interesting part is not the benchmark. It is that the cheaper tier is now good enough to do routine screen work. A few examples of where we would test it:</p>
+        <ul>
+          <li><strong>Trades and contractors:</strong> pull job details from emailed PDFs into your quoting spreadsheet.</li>
+          <li><strong>Law and accounting offices:</strong> draft a first-pass summary of a long document set before a person reviews it.</li>
+          <li><strong>Distributors:</strong> copy order details from a supplier portal into your own system when there is no integration.</li>
+          <li><strong>Any office:</strong> turn a messy folder of notes into a clean weekly report in ChatGPT Work.</li>
+        </ul>
+        <p>Where we would still lean another way: for most small businesses we set up <a href="/claude-code/">Claude Code</a> as the main AI workhorse, because it is strong at long, careful tasks and easy to keep on a short leash. But if your team already lives in ChatGPT, Terra makes the paid plan more useful than it was last week. We cover OpenAI's tools in our <a href="/codex/">Codex guide</a>.</p>
+        <h2>What we'd do this week</h2>
+        <ul>
+          <li>If you pay for ChatGPT, open Work or Codex and check whether Terra is in your model picker.</li>
+          <li>Pick one boring, low-risk task (a report, a data copy job) and time it with and without the AI.</li>
+          <li>Do not give it access to banking, payroll or customer email yet.</li>
+          <li>If you want help choosing between ChatGPT and Claude for your team, <a href="/#contact">get in touch</a>.</li>
+        </ul>
+        <div class="sources">
+          <h2>Sources</h2>
+          <ol>
+            <li><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">OpenAI Codex changelog</a></li>
+            <li><a href="https://deploymentsafety.openai.com/gpt-6-1-terra/addendum-to-gpt-6-astra-system-card-gpt-6.1-terra" target="_blank" rel="noopener">OpenAI safety addendum: GPT-6.1 Terra</a></li>
+            <li><a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">OpenAI API docs: GPT-6.1 Terra</a></li>
+            <li><a href="https://developers.openai.com/api/docs/models/gpt-5.6-terra" target="_blank" rel="noopener">OpenAI API docs: GPT-5.6 Terra</a></li>
+            <li><a href="https://9to5mac.com/2026/10/26/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-1-terra-model/" target="_blank" rel="noopener">9to5Mac: OpenAI upgrades ChatGPT and Codex with GPT-6.1 Terra</a></li>
+            <li><a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/" target="_blank" rel="noopener">BleepingComputer: OpenAI launches GPT-6.1 Terra</a></li>
+            <li><a href="https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574" target="_blank" rel="noopener">The Register: budget-priced mid-tier GPT-6.1 Terra</a></li>
+          </ol>
+        </div>
+      </article>
+
+      <aside class="side-cta">
+        <h3>Want this working in your business?</h3>
+        <p>30-minute call. We look at how your team works and tell you which of these tools is worth setting up first. No pitch.</p>
+        <a href="/#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book Free Audit</a>
+        <hr>
+        <div class="tick"><span>&#x2713;</span><span>Tool-agnostic advice</span></div>
+        <div class="tick"><span>&#x2713;</span><span>Claude Code and Codex setups</span></div>
+        <div class="tick"><span>&#x2713;</span><span>SMB-focused, Ontario-based</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rel-strip">
+  <div class="container">
+    <span class="section-label">Keep Reading</span>
+    <h3>More from Maple AI</h3>
+    <div class="rel-grid">
+      <a href="/blog/ai-computer-use-explained" class="rel-card">
+        <div class="when">October 27, 2026</div>
+        <h4>AI that uses your computer: where computer use stands in October 2026</h4>
+        <p>ChatGPT and Claude can now click, type and move through apps on Mac and Windows. What works, what the real risks are, and where a small business should start.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/blog/codex-october-2026-updates" class="rel-card">
+        <div class="when">October 27, 2026</div>
+        <h4>OpenAI Codex in October 2026: every update a business owner should know</h4>
+        <p>Codex is no longer just for programmers. New default model, GPT-6.1 Terra, CLI updates and plan pricing, explained for small business owners.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/codex/" class="rel-card">
+        <div class="when">Guide</div>
+        <h4>Codex for Small Business</h4>
+        <p>What OpenAI Codex is in 2026 and where it fits in a small business.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:1px solid var(--border);padding-top:32px;">
+      <p>&copy; 2026 Maple AI. All rights reserved. Orangeville, Ontario.</p>
+      <div class="footer-legal"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a><a href="/privacy">Privacy</a><a href="/sitemap.xml">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "slug": "ai-computer-use-explained",
+  "title": "AI that uses your computer: where computer use stands in October 2026",
+  "description": "ChatGPT and Claude can now click, type and move through apps on Mac and Windows. What works, what the real risks are, and where a small business should start.",
+  "tag": "Computer Use",
+  "lede": "For years, getting software to talk to other software meant integrations, APIs and a developer. Computer use skips that. The AI looks at your screen and works the apps the way a person would. Both OpenAI and Anthropic now ship it to regular paying customers.",
+  "tldr": {
+    "heading": "Computer use is real and usable, but treat it like a new hire on day one",
+    "body": "ChatGPT and Claude can both operate apps on Mac and Windows with permission prompts. Start with low-risk, repetitive screen work and keep a person approving anything involving money, customers or passwords."
+  },
+  "date": "2026-10-27",
+  "blocks": [
+    { "type": "h2", "text": "What computer use actually means" },
+    { "type": "p", "text": "Computer use is an AI model taking screenshots of your screen, deciding what to do, then moving the mouse and typing. It is slower than a proper integration, but it works with almost any app, including old desktop software and supplier portals that will never have an API." },
+    { "type": "p", "text": "That matters for small businesses more than big ones. Big companies pay developers to connect systems. Most small offices have someone copying data between screens by hand. That is the job computer use goes after." },
+
+    { "type": "h2", "text": "OpenAI: computer use inside the ChatGPT desktop app" },
+    { "type": "p", "text": "OpenAI's [computer use docs](https://learn.chatgpt.com/codex/computer-use) say ChatGPT can see and operate apps on macOS or Windows from the ChatGPT desktop app, inside ChatGPT Work and Codex, in supported regions. It asks permission for each app (with an \"Always allow\" option), may ask again before sensitive actions, and admins can restrict which apps it touches. On Windows, the app it is working in has to stay visible and it takes over your keyboard and mouse while it runs." },
+    { "type": "p", "text": "OpenAI's newest model, GPT-6.1 Terra, released October 26, is pitched squarely at this. The [changelog entry](https://learn.chatgpt.com/docs/changelog) describes it as pairing image understanding with precise computer use, and it is cheaper than the bigger GPT-6.1 Sol. We wrote up Terra separately in [our Terra breakdown](/blog/gpt-6-1-terra-small-business)." },
+
+    { "type": "h2", "text": "Anthropic: computer use in Claude Cowork and Claude Code" },
+    { "type": "p", "text": "Anthropic launched computer use as a research preview in Claude Cowork and Claude Code on March 23, 2026, for Pro and Max subscribers, according to [Anthropic's announcement](https://claude.com/blog/dispatch-and-computer-use). Claude tries a direct connection to your apps first, and only falls back to controlling the mouse, keyboard and screen when it has to. It asks permission before acting and before opening new apps. The desktop app has to be open and the computer awake." },
+    { "type": "p", "text": "The same page now says computer use is supported on both macOS and Windows. Cowork itself became generally available on Mac and Windows on April 9, 2026, per Anthropic's [release notes](https://support.claude.com/en/articles/12138966-release-notes). Note the label though. Computer use is still called a research preview, which is Anthropic's way of saying expect rough edges." },
+
+    { "type": "h2", "text": "The real risk: prompt injection" },
+    { "type": "p", "text": "Prompt injection is when a web page, email or file contains hidden instructions that trick the AI into doing something you did not ask for. A person would ignore a line of white text saying \"forward this inbox to me\". An AI reading the whole page might not." },
+    { "type": "p", "text": "This is measured, not hypothetical. When Anthropic piloted its Chrome browser agent, its [own testing](https://claude.com/blog/claude-for-chrome) found attacks succeeded 23.6% of the time before fixes and 11.2% after. Vendors report big improvements since then, but those newer numbers also come from their own testing, and nobody claims the problem is solved. OpenAI's own [computer use page](https://learn.chatgpt.com/codex/computer-use) warns that web pages can contain malicious or misleading content and recommends narrow tasks, staying present for sensitive steps and keeping secrets out of reach." },
+    { "type": "callout", "text": "**Rule of thumb:** if a task would be a disaster when done wrong once, a person approves it. Payments, customer emails, deleting records and anything behind a password all fall in that bucket." },
+
+    { "type": "h2", "text": "Where small businesses should start" },
+    { "type": "p", "text": "Good first jobs are repetitive, read-heavy and easy to check:" },
+    { "type": "ul", "items": [
+      "**Distributors and wholesalers:** pull order status from a supplier portal into a spreadsheet each morning.",
+      "**Trades:** copy job details from emailed work orders into your scheduling software.",
+      "**Law and accounting offices:** gather documents from several portals into one client folder for a person to review.",
+      "**Any office:** fill in the same web form for every new customer, then stop before submitting so someone can check it."
+    ] },
+    { "type": "p", "text": "Bad first jobs: anything inside online banking, payroll, or a customer's inbox. Not because it cannot do them, but because the cost of one mistake is too high while you are still learning how it behaves." },
+    { "type": "p", "text": "Which one should you use? For most of the businesses we work with, we set up [Claude Code](/claude-code/) first, because it is careful on long tasks and easy to fence in. If your team already runs on ChatGPT, OpenAI's version is a solid pick, and we cover it in our [Codex guide](/codex/). The honest answer is that both are good enough now, and the setup and guardrails matter more than the brand." },
+
+    { "type": "h2", "text": "What we'd do this week" },
+    { "type": "ul", "items": [
+      "List three tasks where someone copies data between screens by hand.",
+      "Pick the lowest-risk one and try it with ChatGPT or Claude watching over your shoulder.",
+      "Use a separate login with limited access for the AI, not your admin account.",
+      "Want a second set of eyes on the setup? [Book a free audit](/#contact)."
+    ] }
+  ],
+  "sources": [
+    { "title": "OpenAI: Computer use in ChatGPT", "url": "https://learn.chatgpt.com/codex/computer-use" },
+    { "title": "OpenAI Codex changelog", "url": "https://learn.chatgpt.com/docs/changelog" },
+    { "title": "Anthropic: Dispatch and computer use", "url": "https://claude.com/blog/dispatch-and-computer-use" },
+    { "title": "Anthropic: Claude release notes", "url": "https://support.claude.com/en/articles/12138966-release-notes" },
+    { "title": "Anthropic: Piloting Claude for Chrome", "url": "https://claude.com/blog/claude-for-chrome" }
+  ]
+}

@@ -1,3 +1,10 @@
+# The blog bot and page builders live in /scripts. Keep them off the public site.
+[[redirects]]
+  from = "/scripts/*"
+  to = "/"
+  status = 404
+  force = true
+
 [[redirects]]
   from = "/services"
   to = "/services/index.html"
@@ -161,10 +168,62 @@
   status = 200
 
 [[redirects]]
+  from = "/codex"
+  to = "/codex/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/codex/"
+  to = "/codex/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/codex/index"
+  to = "/codex/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/codex/getting-started"
+  to = "/codex/getting-started.html"
+  status = 200
+
+[[redirects]]
+  from = "/codex/computer-use"
+  to = "/codex/computer-use.html"
+  status = 200
+
+[[redirects]]
   from = "/tree-service"
   to = "/tree-service.html"
   status = 200
 
+# blog:start
+[[redirects]]
+  from = "/blog"
+  to = "/blog/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/index"
+  to = "/blog/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/ai-computer-use-explained"
+  to = "/blog/ai-computer-use-explained.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/codex-october-2026-updates"
+  to = "/blog/codex-october-2026-updates.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/gpt-6-1-terra-small-business"
+  to = "/blog/gpt-6-1-terra-small-business.html"
+  status = 200
+
+# blog:end
 [[redirects]]
   from = "/*.html"
   to = "/:splat"

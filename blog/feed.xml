@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Maple AI Blog</title>
+    <link>https://mapleai.io/blog/</link>
+    <atom:link href="https://mapleai.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Plain-English AI news for Canadian small business owners.</description>
+    <language>en-ca</language>
+    <item>
+      <title>AI that uses your computer: where computer use stands in October 2026</title>
+      <link>https://mapleai.io/blog/ai-computer-use-explained</link>
+      <guid isPermaLink="true">https://mapleai.io/blog/ai-computer-use-explained</guid>
+      <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
+      <description>ChatGPT and Claude can now click, type and move through apps on Mac and Windows. What works, what the real risks are, and where a small business should start.</description>
+    </item>
+    <item>
+      <title>OpenAI Codex in October 2026: every update a business owner should know</title>
+      <link>https://mapleai.io/blog/codex-october-2026-updates</link>
+      <guid isPermaLink="true">https://mapleai.io/blog/codex-october-2026-updates</guid>
+      <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
+      <description>Codex is no longer just for programmers. New default model, GPT-6.1 Terra, CLI updates and plan pricing, explained for small business owners.</description>
+    </item>
+    <item>
+      <title>GPT-6.1 Terra: what OpenAI's new mid-tier model means for your business</title>
+      <link>https://mapleai.io/blog/gpt-6-1-terra-small-business</link>
+      <guid isPermaLink="true">https://mapleai.io/blog/gpt-6-1-terra-small-business</guid>
+      <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
+      <description>OpenAI released GPT-6.1 Terra on October 26. Here is who gets it, what it costs, what it is good at, and whether a small business should care.</description>
+    </item>
+  </channel>
+</rss>

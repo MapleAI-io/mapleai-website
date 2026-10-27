@@ -57,6 +57,21 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://mapleai.io/codex/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mapleai.io/codex/getting-started</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mapleai.io/codex/computer-use</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://mapleai.io/how-it-works</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -117,4 +132,26 @@
     <changefreq>yearly</changefreq>
   </url>
 
+  <!-- blog:start -->
+  <url>
+    <loc>https://mapleai.io/blog/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mapleai.io/blog/ai-computer-use-explained</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://mapleai.io/blog/codex-october-2026-updates</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://mapleai.io/blog/gpt-6-1-terra-small-business</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <!-- blog:end -->
 </urlset>

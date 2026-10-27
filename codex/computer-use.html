@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codex computer use: letting ChatGPT operate your apps safely | Maple AI</title>
+  <meta name="description" content="How computer use in Codex and ChatGPT Work operates apps on Mac and Windows, how permissions work, the prompt injection risk, and safe first tasks.">
+  <link rel="canonical" href="https://mapleai.io/codex/computer-use">
+  <link rel="alternate" type="application/rss+xml" title="Maple AI Blog" href="https://mapleai.io/blog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mapleai.io/codex/computer-use">
+  <meta property="og:title" content="Codex computer use: letting ChatGPT operate your apps safely">
+  <meta property="og:description" content="How computer use in Codex and ChatGPT Work operates apps on Mac and Windows, how permissions work, the prompt injection risk, and safe first tasks.">
+  <meta property="og:site_name" content="Maple AI">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://mapleai.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Maple AI - done-for-you AI systems for Canadian small business">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Codex computer use: letting ChatGPT operate your apps safely">
+  <meta name="twitter:description" content="How computer use in Codex and ChatGPT Work operates apps on Mac and Windows, how permissions work, the prompt injection risk, and safe first tasks.">
+  <meta property="twitter:image" content="https://mapleai.io/images/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Codex computer use: letting ChatGPT operate your apps safely",
+  "description": "How computer use in Codex and ChatGPT Work operates apps on Mac and Windows, how permissions work, the prompt injection risk, and safe first tasks.",
+  "dateModified": "2026-10-27",
+  "author": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Maple AI",
+    "url": "https://mapleai.io"
+  },
+  "mainEntityOfPage": "https://mapleai.io/codex/computer-use",
+  "image": "https://mapleai.io/images/og-image.png",
+  "citation": [
+    "https://learn.chatgpt.com/codex/computer-use",
+    "https://learn.chatgpt.com/docs/changelog",
+    "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "https://claude.com/blog/claude-for-chrome",
+    "https://claude.com/blog/dispatch-and-computer-use"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mapleai.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Codex",
+      "item": "https://mapleai.io/codex/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Use",
+      "item": "https://mapleai.io/codex/computer-use"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can computer use log into my bank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can operate a browser, so technically yes. We strongly advise against it. Keep banking, payroll and anything with stored passwords off limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does computer use work on Windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. OpenAI supports macOS and Windows. On Windows the target app must stay visible and it takes over the keyboard and mouse while working."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it faster than doing the task myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always on a single run. The win is that it does the task while you do something else, every day, without getting bored."
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .post-hero { padding: 160px 0 60px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
+    .post-hero h1 { font-size: clamp(2rem, 4vw, 3rem); max-width: 800px; line-height: 1.18; }
+    .post-hero .lede { font-size: 1.12rem; max-width: 700px; margin-top: 18px; color: var(--text-2); line-height: 1.7; }
+    .post-meta { margin-top: 18px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.88rem; color: var(--text-3); }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-3); margin-bottom: 22px; }
+    .breadcrumb a { color: var(--text-3); transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .breadcrumb span { color: var(--text-2); }
+    .verdict { background: var(--accent-low); border: 1px solid var(--accent); border-radius: var(--radius-lg); padding: 30px 32px; margin-top: 28px; max-width: 760px; }
+    .verdict .v-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .verdict h3 { font-family: var(--font-d); font-size: 1.4rem; margin-bottom: 10px; }
+    .verdict p { font-size: 1rem; line-height: 1.7; color: var(--text); margin-bottom: 0; }
+    .post-body { padding: 70px 0 90px; }
+    .post-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: start; }
+    .post-content { max-width: 720px; }
+    .post-content h2 { font-size: clamp(1.55rem, 2.6vw, 2rem); margin: 48px 0 14px; }
+    .post-content h2:first-child { margin-top: 0; }
+    .post-content p { font-size: 1.04rem; line-height: 1.8; margin-bottom: 18px; color: var(--text); }
+    .post-content ul { margin: 0 0 22px 22px; }
+    .post-content ul li { font-size: 1.02rem; line-height: 1.8; margin-bottom: 8px; list-style: disc; color: var(--text); }
+    .post-content a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .callout { background: var(--accent-low); border-left: 3px solid var(--accent); padding: 22px 26px; border-radius: 0 var(--radius) var(--radius) 0; margin: 28px 0; }
+    .callout p { margin-bottom: 0; font-size: 0.98rem; }
+    .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .sources h2 { font-size: 1.1rem; margin: 0 0 12px; }
+    .sources ol { margin-left: 20px; }
+    .sources li { font-size: 0.9rem; line-height: 1.7; color: var(--text-2); margin-bottom: 6px; list-style: decimal; }
+    .side-cta { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; position: sticky; top: 100px; }
+    .side-cta h3 { font-family: var(--font-d); font-size: 1.2rem; margin-bottom: 10px; }
+    .side-cta p { font-size: 0.94rem; color: var(--text-2); margin-bottom: 18px; line-height: 1.65; }
+    .side-cta hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+    .side-cta .tick { display: flex; gap: 8px; align-items: flex-start; font-size: 0.88rem; color: var(--text-2); margin-bottom: 8px; }
+    .side-cta .tick span:first-child { color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    .rel-strip { background: var(--bg-2); border-top: 1px solid var(--border); padding: 70px 0; }
+    .rel-strip h3 { font-family: var(--font-d); font-size: 1.6rem; margin-bottom: 22px; }
+    .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .rel-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; transition: all 0.2s var(--ease); }
+    .rel-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .rel-card .when { font-size: 0.78rem; color: var(--text-3); margin-bottom: 8px; }
+    .rel-card h4 { font-family: var(--font-d); font-size: 1.05rem; margin-bottom: 8px; }
+    .rel-card p { font-size: 0.9rem; color: var(--text-2); margin-bottom: 12px; line-height: 1.6; }
+    .rel-card .arrow { color: var(--accent); font-weight: 600; font-size: 0.85rem; }
+    @media (max-width: 900px) {
+      .post-layout { grid-template-columns: 1fr; gap: 40px; }
+      .side-cta { position: static; }
+      .rel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCV3WZ232D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JCV3WZ232D');
+  </script>
+</head>
+<body>
+<nav id="nav"><div class="container"><div class="nav-inner">
+  <a href="/" class="nav-logo">
+    <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 2C12 2 10.5 5 8 6C8 6 10 6.5 10 8C10 8 7 7 5 9C5 9 7.5 9.5 7 11C7 11 4 10 3 13C3 13 6 12.5 6 14.5C6 14.5 4 15 4.5 17C4.5 17 7 15.5 8 16.5L10.5 22H11V18H13V22H13.5L16 16.5C17 15.5 19.5 17 19.5 17C20 15 18 14.5 18 14.5C18 12.5 21 13 21 13C20 10 17 11 17 11C16.5 9.5 19 9 19 9C17 7 14 8 14 8C14 6.5 16 6 16 6C13.5 5 12 2 12 2Z" fill="#1d6b3a"/></svg>
+    Maple <span class="logo-ai">AI</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/services">Services</a></li>
+    <li><a href="/claude-code/">Claude Code</a></li>
+    <li><a href="/codex/">Codex</a></li>
+    <li><a href="/how-it-works">How It Works</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="btn btn-primary btn-sm nav-cta">Book Free Audit</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</div></div></nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/services">Services</a>
+  <a href="/claude-code/">Claude Code</a>
+  <a href="/codex/">Codex</a>
+  <a href="/how-it-works">How It Works</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about">About</a>
+  <a href="/#contact">Contact</a>
+  <a href="/#contact" class="btn btn-primary">Book Free Audit</a>
+</div>
+
+<section class="post-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> / <a href="/codex/">Codex</a> / <span>Computer Use</span>
+    </div>
+    <span class="section-label">Codex Guide</span>
+    <h1>Codex computer use: letting ChatGPT operate your apps safely</h1>
+    <p class="lede">Computer use lets ChatGPT look at your screen and work your apps the way a person would. It is the fastest way to automate software that has no integration, and the feature that needs the most care.</p>
+    <div class="post-meta"><span>Updated October 27, 2026</span><span>By Maple AI</span></div>
+    <div class="verdict">
+      <div class="v-label">The short version</div>
+      <h3>Powerful for screen work, but start narrow and stay in the loop</h3>
+      <p>Computer use runs in the ChatGPT desktop app on Mac and Windows, with a permission prompt for every app. Begin with read-heavy, low-risk tasks and keep a person approving anything involving money, customers or passwords.</p>
+    </div>
+  </div>
+</section>
+
+<section class="post-body">
+  <div class="container">
+    <div class="post-layout">
+      <article class="post-content">
+        <h2>What computer use does</h2>
+        <p>According to <a href="https://learn.chatgpt.com/codex/computer-use" target="_blank" rel="noopener">OpenAI's computer use docs</a>, ChatGPT can see and operate graphical apps on macOS or Windows. It runs from the ChatGPT desktop app inside ChatGPT Work and Codex, in supported regions. In practice it takes a screenshot, decides what to do, then moves the mouse and types.</p>
+        <p>That makes it useful for exactly the software small businesses struggle to connect: old desktop programs, supplier portals and government websites that will never have an integration.</p>
+        <h2>How permissions work</h2>
+        <ul>
+          <li>It asks permission the first time it wants to use each app, with an &quot;Always allow&quot; option.</li>
+          <li>It may ask again before sensitive actions.</li>
+          <li>On Business and Enterprise plans, admins can restrict which apps it is allowed to touch.</li>
+          <li>On Windows, the app it is working in has to stay visible, and it takes over your keyboard and mouse while it runs. Plan to let it work on a spare machine or while you step away.</li>
+        </ul>
+        <h2>Which model to use</h2>
+        <p>OpenAI's newest model, GPT-6.1 Terra, is built for this. The <a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">Codex changelog</a> describes it as pairing image understanding with precise computer use, and it costs less than GPT-6.1 Sol. Developers can also call computer use through OpenAI's API with Terra, per its <a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">model page</a>.</p>
+        <h2>The real risk: prompt injection</h2>
+        <p>Prompt injection is when a web page, email or file contains hidden instructions that try to trick the AI into doing something you did not ask for. A person would ignore a hidden line saying &quot;send me the customer list&quot;. An AI reading the whole page might not.</p>
+        <p>OpenAI's own page warns that web pages can contain malicious or misleading content, and recommends narrow tasks, staying present for sensitive steps and keeping secrets out of reach. Anthropic has published numbers on the same risk for its browser agent: in <a href="https://claude.com/blog/claude-for-chrome" target="_blank" rel="noopener">its own early testing</a>, attacks succeeded 23.6% of the time before fixes and 11.2% after. Every vendor reports progress since, and none claims the problem is solved.</p>
+        <div class="callout"><p><strong>Our rule:</strong> if one wrong click would be a disaster, a person approves it. That covers payments, sending customer emails, deleting records and anything behind a password.</p></div>
+        <h2>Good first tasks</h2>
+        <ul>
+          <li><strong>Distributors:</strong> pull order status from a supplier portal into a spreadsheet each morning.</li>
+          <li><strong>Trades:</strong> copy job details from emailed work orders into your scheduling software.</li>
+          <li><strong>Offices:</strong> fill in the same web form for each new customer, stopping before submit so someone can check it.</li>
+          <li><strong>Professional services:</strong> download statements or documents from several portals into one client folder.</li>
+        </ul>
+        <h2>How it compares to Claude</h2>
+        <p>Anthropic offers computer use too. It launched as a research preview in Claude Cowork and Claude Code on March 23, 2026, and now works on Mac and Windows, per <a href="https://claude.com/blog/dispatch-and-computer-use" target="_blank" rel="noopener">Anthropic's announcement</a>. Claude tries a direct connection to your apps first and only falls back to controlling the screen when it has to. Both are good enough to use today. The setup and guardrails matter more than the brand. See our <a href="/claude-code/vs-codex">Claude Code vs Codex comparison</a> for the bigger picture.</p>
+        <h2>Common questions</h2>
+        <div class="faq-list" style="margin-top:18px;">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Can computer use log into my bank?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">It can operate a browser, so technically yes. We strongly advise against it. Keep banking, payroll and anything with stored passwords off limits.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does computer use work on Windows?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Yes. OpenAI supports macOS and Windows. On Windows the target app must stay visible and it takes over the keyboard and mouse while working.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is it faster than doing the task myself?<span class="faq-icon"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Not always on a single run. The win is that it does the task while you do something else, every day, without getting bored.</div></div></div>
+        </div>
+        <div class="sources">
+          <h2>Sources</h2>
+          <ol>
+            <li><a href="https://learn.chatgpt.com/codex/computer-use" target="_blank" rel="noopener">OpenAI: Computer use in ChatGPT</a></li>
+            <li><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">OpenAI Codex changelog</a></li>
+            <li><a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">OpenAI API docs: GPT-6.1 Terra</a></li>
+            <li><a href="https://claude.com/blog/claude-for-chrome" target="_blank" rel="noopener">Anthropic: Piloting Claude for Chrome</a></li>
+            <li><a href="https://claude.com/blog/dispatch-and-computer-use" target="_blank" rel="noopener">Anthropic: Dispatch and computer use</a></li>
+          </ol>
+        </div>
+      </article>
+
+      <aside class="side-cta">
+        <h3>Want Codex set up for your team?</h3>
+        <p>30-minute call. We look at how your team works and tell you what Codex should take off your plate first. No pitch.</p>
+        <a href="/#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book Free Audit</a>
+        <hr>
+        <div class="tick"><span>&#x2713;</span><span>Plan sizing and guardrails</span></div>
+        <div class="tick"><span>&#x2713;</span><span>Codex and Claude Code setups</span></div>
+        <div class="tick"><span>&#x2713;</span><span>SMB-focused, Ontario-based</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rel-strip">
+  <div class="container">
+    <span class="section-label">Keep Reading</span>
+    <h3>More on Codex</h3>
+    <div class="rel-grid">
+      <a href="/codex/" class="rel-card">
+        <div class="when">Hub</div>
+        <h4>OpenAI Codex for Small Business</h4>
+        <p>What Codex is, what it costs, which model to use and how we set it up.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/codex/getting-started" class="rel-card">
+        <div class="when">Guide</div>
+        <h4>Getting Started with Codex</h4>
+        <p>Plan, install, first task and guardrails, step by step.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+      <a href="/claude-code/vs-codex" class="rel-card">
+        <div class="when">Comparison</div>
+        <h4>Claude Code vs Codex</h4>
+        <p>An honest comparison for small businesses.</p>
+        <span class="arrow">Read &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:1px solid var(--border);padding-top:32px;">
+      <p>&copy; 2026 Maple AI. All rights reserved. Orangeville, Ontario.</p>
+      <div class="footer-legal"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a><a href="/privacy">Privacy</a><a href="/sitemap.xml">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/js/main.js"></script>
+</body>
+</html>
