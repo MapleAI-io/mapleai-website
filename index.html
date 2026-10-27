@@ -113,6 +113,13 @@
   </script>
 
   <link rel="stylesheet" href="css/styles.css">
+  <style>
+    #google-app { border-bottom: 1px solid var(--line); scroll-margin-top: 96px; }
+    #google-app .app-description { max-width: 70ch; }
+    #google-app h2 { font-size: clamp(1.9rem, 3.4vw, 2.65rem); letter-spacing: -0.025em; line-height: 1.2; }
+    #google-app p { margin-top: 18px; color: var(--body); line-height: 1.75; }
+    #google-app a { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCV3WZ232D"></script>
   <script>
@@ -513,6 +520,17 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </div>
 </section>
 
+<section id="google-app" aria-labelledby="google-app-title">
+  <div class="container">
+    <div class="app-description">
+      <h2 id="google-app-title">Maple AI Ads Agent</h2>
+      <p>Our managed Google integration helps authorized business clients review Google Ads performance and handle incoming Google Local Services enquiries. It reads account, campaign, budget and lead information to support reporting and follow-up.</p>
+      <p>For clients who approve the relevant features, it can use AI to draft lead replies, send them through a connected Gmail account to Google's lead-message relay, check the matching sent receipt and conversation history, and save qualified enquiries to the client's Jobber account. Reporting access alone does not turn on replies, customer creation or advertising changes.</p>
+      <p>This is a client-managed service, not a public self-service sign-in tool. Each connection and enabled action requires the client's authorization. Read <a href="/privacy#google-data">how we access, use, store and share Google data</a>, or <a href="mailto:sales@mapleai.io">contact Maple AI about your connection</a>.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ── Locations ── -->
 <section id="locations">
   <div class="container">
@@ -714,6 +732,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="footer-bottom">
       <p>© 2026 Maple AI. All rights reserved. Orangeville, Ontario.</p>
       <div class="footer-legal">
+        <a href="/#google-app">Google integration</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="sitemap.xml">Sitemap</a>
       </div>

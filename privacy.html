@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy | Maple AI</title>
-  <meta name="description" content="How Maple AI collects, uses and protects your information. Plain-English privacy policy for mapleai.io, written to Canadian PIPEDA standards.">
+  <meta name="description" content="How Maple AI handles website enquiries and authorized Google integration data, including access, use, storage, sharing and deletion requests.">
   <link rel="canonical" href="https://mapleai.io/privacy">
 
   <!-- Open Graph -->
@@ -46,7 +46,7 @@
     "description": "How Maple AI collects, uses and protects your information.",
     "isPartOf": { "@id": "https://mapleai.io/#website" },
     "publisher": { "@id": "https://mapleai.io/#organization" },
-    "dateModified": "2026-08-14"
+    "dateModified": "2026-10-22"
   }
   </script>
 
@@ -63,6 +63,7 @@
     .legal-body li::before { content: ""; position: absolute; left: 2px; top: 10px; width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
     .legal-body a { color: var(--green); font-weight: 600; }
     .legal-body strong { color: var(--ink); }
+    .legal-body h2 { scroll-margin-top: 100px; }
   </style>
 </head>
 <body>
@@ -91,7 +92,7 @@
 <section class="legal-hero">
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p>Last updated August 14, 2026</p>
+    <p>Last updated October 22, 2026</p>
   </div>
 </section>
 
@@ -99,12 +100,13 @@
   <div class="container">
 
     <h2>The short version</h2>
-    <p>Maple AI is a one-person consultancy in Orangeville, Ontario. We collect the minimum we need to reply to you and to understand how the site is used. We do not sell your information, we do not share it with advertisers, and we do not send marketing email to people who did not ask for it.</p>
+    <p>Maple AI is a one-person consultancy in Orangeville, Ontario. This policy covers our website and the authorized Google integrations described below. We use information to respond to enquiries and provide the services a client has requested. We do not sell personal information or send marketing email to people who did not ask for it.</p>
+    <p>Using a connected client service? Go directly to <a href="#google-data">Google integration data</a> for its access, use, storage, sharing and deletion details.</p>
 
     <h2>Who we are</h2>
     <p>Maple AI (also operating as Maple AI &amp; Automation) is owned and operated by Shawn Lowry in Orangeville, Ontario, Canada. For anything in this policy, contact <a href="mailto:sales@mapleai.io">sales@mapleai.io</a>.</p>
 
-    <h2>What we collect</h2>
+    <h2>What this website collects</h2>
     <p><strong>When you fill in the contact form.</strong> Your name, email address, phone number if you provide one, and whatever you write in the message. That is it. There are no hidden fields.</p>
     <p><strong>When you browse the site.</strong> Standard analytics through Google Analytics 4: pages viewed, approximate location at the city level, device and browser type, and how you arrived. This is aggregated and is not used to identify you personally.</p>
     <p>We do not collect payment details through this website. Client invoicing runs separately through Stripe, which handles card data directly and never passes it to us.</p>
@@ -115,7 +117,7 @@
       <li>To understand which pages are useful so the site can be improved</li>
       <li>To meet record-keeping obligations for work we are engaged to do</li>
     </ul>
-    <p>We do not use your information for automated decision-making, and we do not build advertising profiles.</p>
+    <p>Website enquiry data is not used to build advertising profiles. AI-assisted lead handling in authorized client integrations is described separately below.</p>
 
     <h2>Who else touches your data</h2>
     <p>A short, honest list of the services involved when you use this site:</p>
@@ -124,7 +126,7 @@
       <li><strong>Google Analytics 4</strong> provides aggregate usage statistics</li>
       <li><strong>Microsoft and Google email services</strong> carry the message once it reaches our inbox</li>
     </ul>
-    <p>Each of these holds data under its own privacy terms. We do not pass your information to anyone else, and we never sell it.</p>
+    <p>Each of these holds data under its own privacy terms. These are the website services, not the complete list of processors for a connected client integration. Those are described below. We never sell your information.</p>
 
     <h2>Cookies</h2>
     <p>The only cookies set are the analytics cookies described above. There are no advertising or tracking cookies. You can block cookies in your browser settings and the site will still work normally.</p>
@@ -143,7 +145,37 @@
     <p>Email <a href="mailto:sales@mapleai.io">sales@mapleai.io</a> and we will action it within 30 days. There is no charge.</p>
 
     <h2>Client data we work with</h2>
-    <p>This is worth stating plainly, because it is the question clients actually ask. When Maple AI builds systems, we often work inside a client's own tools and data. That work is governed by the engagement agreement, not by this policy. Our standing practice is read-only access first, written approval before any system writes back, and no client data used to train anything.</p>
+    <p>When Maple AI builds systems, we often work inside a client's own tools and data. The engagement agreement defines the approved service and actions. This policy also describes the Google-data practices of Maple AI Ads Agent. Our standing practice is read-only access first and written approval before a system writes back. We do not use client data to train our own AI models or general-purpose AI models.</p>
+
+    <h2 id="google-data">Google integration data</h2>
+    <p><a href="/#google-app">Maple AI Ads Agent</a> is a managed integration for business clients who authorize Maple AI to connect their accounts. The account owner authorizes access through Google. Separate client approval controls which reporting, lead-reply and customer-record features are enabled. Visiting this website does not connect a Google account or activate those features.</p>
+
+    <h2>Google data we access</h2>
+    <ul>
+      <li><strong>Google Ads reporting:</strong> account identifiers and settings, campaigns, budgets, advertising assets, keywords or search terms, and performance information such as spend, impressions, clicks and conversions, as needed for the agreed reporting service</li>
+      <li><strong>Google Local Services leads:</strong> lead identifiers, type, status and creation time, conversation participants, message text and timestamps, and contact or service details supplied in an enquiry</li>
+      <li><strong>Connected Gmail for approved lead replies:</strong> Google lead-notification emails, relevant message headers and thread identifiers, notification content, and matching Sent messages used to verify an existing reply</li>
+      <li><strong>Connection credentials:</strong> authorization tokens needed for the approved server-side connection</li>
+    </ul>
+    <p>The lead responder is designed to process relevant Google lead notifications and matching replies, not to analyse an entire mailbox for unrelated purposes. The permissions displayed by Google may cover more data than the specific messages the workflow uses.</p>
+
+    <h2>How we use Google data</h2>
+    <p>We use advertising information to prepare reports, check configuration and identify issues for the connected business. Where the client has enabled lead handling, we use the relevant conversation to draft a response, check safety and opt-out conditions, and extract customer-provided qualification details. Approved replies are sent through the connected Gmail account to Google's lead relay. Sent-message and Google conversation checks help distinguish a submitted reply from a uniquely reconciled receipt.</p>
+    <p>Where separately approved, a qualified enquiry can create or match a customer and create a request in the client's Jobber account. Reporting access does not itself authorize advertising changes, replies or customer creation. We do not sell Google user data, use it for unrelated advertising profiles, or use it to train our own AI models or general-purpose AI models.</p>
+
+    <h2>Where Google data is processed and shared</h2>
+    <ul>
+      <li><strong>Google:</strong> provides the account, reporting, lead-conversation and Gmail services, including the lead relay used for an approved reply</li>
+      <li><strong>Netlify:</strong> hosts the integration's server functions and its protected server-side configuration</li>
+      <li><strong>Supabase:</strong> stores reporting and operational records, including identifiers, timestamps, receipt state and duplicate-prevention records</li>
+      <li><strong>Anthropic's Claude API:</strong> processes relevant enquiry text and conversation context when AI drafting or qualification is enabled, to return a draft or structured qualification details</li>
+      <li><strong>Jobber:</strong> receives qualified customer and service-request details only when that client's handoff feature is approved and enabled</li>
+    </ul>
+    <p>The connected business receives its own reports, conversations and approved customer records. Maple AI may access information to deliver the agreed service, investigate a problem or respond to an authorized support request. Service-provider processing is limited to the relevant workflow, not an independent sale of the data. These providers operate under their applicable service and privacy terms.</p>
+
+    <h2>Storage, retention and disconnection</h2>
+    <p>Google and the connected client's systems retain their source messages and any approved customer records under their own settings. Our integration processes relevant message text during drafting, qualification and receipt verification. It stores reporting snapshots and operational records separately, including account or conversation identifiers, timestamps, hashes, status and duplicate-prevention reservations. Those reservations help prevent an uncertain submission from being sent or created again and do not automatically expire.</p>
+    <p>Client integration data is kept for the agreed service and necessary support, reconciliation and record-keeping. There is no promise that disconnecting an account automatically deletes earlier records. To stop future Google access, remove the connection in your <a href="https://myaccount.google.com/connections" rel="noopener">Google Account's third-party connections</a>. To request service disconnection, a copy, correction or deletion of integration data, email <a href="mailto:sales@mapleai.io">sales@mapleai.io</a> with the business and connection concerned, without sending passwords or tokens. We verify the requester's authority, explain any records that must be retained and coordinate deletion with the client. Removing our connection does not delete the business's original Gmail, Google or Jobber records.</p>
 
     <h2>Security</h2>
     <p>The site runs over HTTPS. Credentials for client systems are held in encrypted storage and are never committed to code or shared over email. No system is perfect, and we will tell you promptly if something goes wrong that affects you.</p>
