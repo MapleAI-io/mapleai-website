@@ -139,8 +139,15 @@
 
 [[redirects]]
   from = "/services/ai-training-workshops"
-  to = "/services/ai-training-workshops.html"
-  status = 200
+  to = "/workshops/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/ai-training-workshops.html"
+  to = "/workshops/"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/claude-code"
@@ -190,6 +197,21 @@
 [[redirects]]
   from = "/codex/computer-use"
   to = "/codex/computer-use.html"
+  status = 200
+
+[[redirects]]
+  from = "/workshops"
+  to = "/workshops/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/workshops/"
+  to = "/workshops/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/workshops/index"
+  to = "/workshops/index.html"
   status = 200
 
 [[redirects]]

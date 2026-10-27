@@ -763,6 +763,10 @@ footer { padding: 64px 0 36px; border-top: 1px solid var(--line); }
 }
 
 /* ── Responsive ── */
+@media (max-width: 1100px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+}
 @media (max-width: 1020px) {
   .nav-links, .nav-cta { display: none; }
   .hamburger { display: flex; }

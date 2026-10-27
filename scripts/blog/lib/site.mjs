@@ -34,6 +34,7 @@ const LINKS = [
   ['/services', 'Services'],
   ['/claude-code/', 'Claude Code'],
   ['/codex/', 'Codex'],
+  ['/workshops/', 'Workshops'],
   ['/how-it-works', 'How It Works'],
   ['/blog/', 'Blog'],
   ['/about', 'About'],

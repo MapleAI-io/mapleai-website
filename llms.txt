@@ -31,7 +31,7 @@ Maple AI also sets up OpenAI Codex and ChatGPT Work for small businesses whose t
 - [Business Automation Audit](https://mapleai.io/services/automation-audit): Operational review that maps where AI saves the most time and money. Free 30-minute starting point
 - [AI and Automation Builds](https://mapleai.io/services/ai-automation-builds): Custom tools on Make.com, Claude and GoHighLevel
 - [Custom AI Chatbots](https://mapleai.io/services/ai-chatbots): Claude-powered chatbots trained on your business that qualify leads and write into your CRM
-- [AI Training and Workshops](https://mapleai.io/services/ai-training-workshops): Team training on Claude, ChatGPT and practical automation
+- [AI Workshops](https://mapleai.io/workshops/): Half-day and full-day hands-on AI workshops for business teams, in person in Ontario or online
 
 ## Blog
 
