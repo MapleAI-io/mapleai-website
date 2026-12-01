@@ -472,7 +472,7 @@
       <div class="contact-info">
         <span class="section-label">Book a Workshop</span>
         <h2>Ask about a workshop</h2>
-        <p>Tell us a little about your team. Shawn replies by email within one business day. Then we set up a free 30-minute call.</p>
+        <p>Tell us one task that eats your week. Shawn replies by email within one business day. He shows you how Claude can handle it. Then we set up a free 30-minute call.</p>
         <div class="contact-details">
           <div class="contact-item">
             <div class="contact-item-icon">
@@ -495,6 +495,7 @@
           <input type="hidden" name="source" id="wk-source" value="">
           <input type="hidden" name="campaign" id="wk-campaign" value="">
           <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+          <input type="hidden" name="length" id="wk-length" value="">
           <div class="form-row">
             <div class="form-group">
               <label for="wk-name">Your name</label>
@@ -505,56 +506,13 @@
               <input type="email" id="wk-email" name="email" placeholder="you@company.com" required>
             </div>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="wk-company">Company name</label>
-              <input type="text" id="wk-company" name="company" placeholder="Your company" required>
-            </div>
-            <div class="form-group">
-              <label for="wk-size">How many people?</label>
-              <select id="wk-size" name="team_size" required>
-                <option value="" disabled selected>Pick one</option>
-                <option value="Just me">Just me</option>
-                <option value="2 to 8">2 to 8</option>
-                <option value="9 to 20">9 to 20</option>
-                <option value="More than 20">More than 20</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="wk-length">Half day or full day?</label>
-              <select id="wk-length" name="length" required>
-                <option value="" disabled selected>Pick one</option>
-                <option value="Half day">Half day</option>
-                <option value="Full day">Full day</option>
-                <option value="Not sure yet">Not sure yet</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="wk-format">In person or online?</label>
-              <select id="wk-format" name="format" required>
-                <option value="" disabled selected>Pick one</option>
-                <option value="In person">In person</option>
-                <option value="Online">Online</option>
-                <option value="Not sure yet">Not sure yet</option>
-              </select>
-            </div>
+          <div class="form-group">
+            <label for="wk-company">Company name</label>
+            <input type="text" id="wk-company" name="company" placeholder="Your company" required>
           </div>
           <div class="form-group">
-            <label for="wk-tool">Which AI tool does your team use?</label>
-            <select id="wk-tool" name="ai_tool" required>
-              <option value="" disabled selected>Pick one</option>
-              <option value="Claude">Claude</option>
-              <option value="ChatGPT">ChatGPT</option>
-              <option value="Microsoft Copilot">Microsoft Copilot</option>
-              <option value="More than one">More than one</option>
-              <option value="None yet">None yet</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="wk-goal">What should your team get out of the day?</label>
-            <textarea id="wk-goal" name="goal" placeholder="For example: we all have Claude, but nobody uses it much."></textarea>
+            <label for="wk-task">What is one task that eats your week?</label>
+            <textarea id="wk-task" name="task" placeholder="For example: writing quotes takes me two hours a day."></textarea>
           </div>
           <button type="submit" class="btn btn-primary form-submit">
             Send
