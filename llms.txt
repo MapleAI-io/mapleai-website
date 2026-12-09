@@ -27,6 +27,9 @@ Maple AI also sets up OpenAI Codex and ChatGPT Work for small businesses whose t
 
 ## Services
 
+- [The Maple Growth System & Maple OS](https://mapleai.io/marketing): Outsourced marketing, Google Ads, Meta Ads, conversion websites, Maple OS CRM, and automated follow-ups. Plans: Maple OS ($299/mo), Maple Growth ($2,500/mo), Maple Partner ($5,000+/mo) CAD
+- [Marketing for Contractors](https://mapleai.io/marketing-for-contractors): Google Ads, Meta Ads, Maple OS CRM, and automated quote follow-ups built for Ontario trades, tree services, landscapers, and contractors
+- [Client Case Studies](https://mapleai.io/case-studies): Live systems shipped for Headwaters Lights (40+ local Meta Ads leads), American Made Tree (24/7 quoting bot + Jobber routing), Groove Badges (12,373 customer records scored), an Ontario security manufacturer, and a family law practice
 - [Services overview](https://mapleai.io/services): The four ways Maple AI engages
 - [Business Automation Audit](https://mapleai.io/services/automation-audit): Operational review that maps where AI saves the most time and money. Free 30-minute starting point
 - [AI and Automation Builds](https://mapleai.io/services/ai-automation-builds): Custom tools on Make.com, Claude and GoHighLevel

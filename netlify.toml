@@ -219,6 +219,21 @@
   to = "/tree-service.html"
   status = 200
 
+[[redirects]]
+  from = "/marketing"
+  to = "/marketing.html"
+  status = 200
+
+[[redirects]]
+  from = "/marketing-for-contractors"
+  to = "/marketing-for-contractors.html"
+  status = 200
+
+[[redirects]]
+  from = "/case-studies"
+  to = "/case-studies.html"
+  status = 200
+
 # blog:start
 [[redirects]]
   from = "/blog"
