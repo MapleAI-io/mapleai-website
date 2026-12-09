@@ -1241,3 +1241,45 @@ footer .nav-logo .logo-ai { color: rgba(255, 255, 255, 0.75); }
   .page-hero { padding: 124px 0 52px; }
   .case-body { padding: 26px 22px; }
 }
+
+/* ── Plain English / Agency Speak Toggle ── */
+.lang-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-soft);
+  border: 1px solid var(--line-strong);
+  border-radius: 100px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  font-family: var(--font);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--body);
+  padding: 6px 13px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background 0.18s var(--ease-out), color 0.18s var(--ease-out);
+  white-space: nowrap;
+}
+.lang-btn.active {
+  background: var(--green);
+  color: #ffffff;
+}
+.lang-btn:not(.active):hover {
+  color: var(--ink);
+}
+.lang-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+}

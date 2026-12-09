@@ -78,3 +78,41 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
 reveals.forEach(el => observer.observe(el));
+
+// ── Plain English / Agency Speak toggle ──
+const langButtons = document.querySelectorAll('.lang-btn[data-lang-mode]');
+if (langButtons.length) {
+  const swappables = document.querySelectorAll('[data-plain][data-agency]');
+  const langNotes = document.querySelectorAll('.lang-note');
+
+  function applyLangMode(mode) {
+    const isAgency = mode === 'agency';
+    swappables.forEach(el => {
+      el.textContent = isAgency ? el.getAttribute('data-agency') : el.getAttribute('data-plain');
+    });
+    langButtons.forEach(btn => {
+      const active = btn.getAttribute('data-lang-mode') === mode;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    langNotes.forEach(note => {
+      note.textContent = isAgency
+        ? 'That is how most agencies talk. Flip back to Plain English.'
+        : 'No jargon. Click Agency Speak to see how other agencies talk.';
+    });
+    try { localStorage.setItem('maple-lang-mode', mode); } catch (e) {}
+  }
+
+  let savedMode = 'plain';
+  try {
+    const stored = localStorage.getItem('maple-lang-mode');
+    if (stored === 'agency' || stored === 'plain') savedMode = stored;
+  } catch (e) {}
+  applyLangMode(savedMode);
+
+  langButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      applyLangMode(btn.getAttribute('data-lang-mode'));
+    });
+  });
+}
